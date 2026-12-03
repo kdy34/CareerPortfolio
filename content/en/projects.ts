@@ -68,7 +68,7 @@ export const projects: Project[] = [
     canShow: [
       {
         title: "Live app",
-        body: "The app is live; the link below opens it. Uploading a résumé shows the full flow: evidence, gaps, bullet rewrites, roadmap, projects, and PDF export.",
+        body: "The app is live; the Live demo link at the top of this page opens it. Uploading a résumé shows the full flow: evidence, gaps, bullet rewrites, roadmap, projects, and PDF export.",
       },
       {
         title: "Illustrative walkthrough",
